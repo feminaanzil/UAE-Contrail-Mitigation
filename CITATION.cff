@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "Contrail mitigation for UAE airlines: SAF allocation and forecast-based altitude adjustment (code)"
+authors:
+  - family-names: Anzil
+    given-names: Femina
+    affiliation: "Emirates Aviation University, Dubai, United Arab Emirates"
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/<your-username>/SAF-contrail-UAE"
+keywords:
+  - contrails
+  - sustainable aviation fuel
+  - CoCiP
+  - ADS-B
+  - ERA5
+  - CORSIA
+  - United Arab Emirates
