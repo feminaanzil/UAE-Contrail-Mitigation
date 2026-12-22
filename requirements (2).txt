@@ -1,0 +1,19 @@
+# Packages used on Google Colab (Python 3). Before publishing, pin the versions you ran with:
+#   in Colab:  !pip freeze | grep -iE "pycontrails|xarray|cfgrib|eccodes|zarr|gcsfs|lightgbm|shap|pandas|numpy|scipy|matplotlib|seaborn|pyarrow|scikit-learn"
+# and replace the lines below with that output (e.g. pycontrails==0.xx.x).
+pycontrails
+xarray
+cfgrib
+eccodes
+zarr
+gcsfs
+lightgbm
+shap
+scikit-learn
+pandas
+numpy
+scipy
+pyarrow
+matplotlib
+seaborn
+orjson
