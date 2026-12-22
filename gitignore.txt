@@ -1,0 +1,28 @@
+# Large data and model outputs (archived on Zenodo instead)
+*.grib
+*.grib2
+*.idx
+*.nc
+*.parquet
+*.pkl
+*.zip
+data/adsb_days/
+data/era5_2025/
+work/
+tracks/
+era5/
+met/
+points/
+results/cocip/
+results/cocip_alt/
+results/cocip_hum/
+
+# Credentials: never commit
+.cdsapirc
+*.env
+.env
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
